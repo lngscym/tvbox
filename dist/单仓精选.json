@@ -1,7 +1,7 @@
 {
  "spider": "https://raw.liucn.cc/box/fty.jar;md5;3d161697458ecbcd2651a749db761ba1",
  "wallpaper": "https://深色壁纸.xxooo.cf/",
- "warningText": "个人自用配置 · 基准源「老刘备」· 生成于 2026-12-27 08:03 · 资源均来自互联网公开分享，仅供学习交流",
+ "warningText": "个人自用配置 · 基准源「老刘备」· 生成于 2026-12-27 18:40 · 资源均来自互联网公开分享，仅供学习交流",
  "sites": [
   {
    "key": "csp_douban",
@@ -3833,21 +3833,18 @@
    "ua": "okHttp/Mod-1.4.0.0"
   },
   {
-   "name": "live",
-   "type": 0,
-   "url": "http://xhztv.top/xhz/live.txt",
-   "playerType": 1,
-   "ua": "okhttp/3.15",
-   "epg": "http://diyp.112114.xyz/?ch={name}&date={date}",
-   "logo": "https://epg.112114.xyz/logo/{name}.png"
-  },
-  {
    "name": "直播",
    "type": 0,
    "playerType": 1,
    "url": "http://xhztv.top/njyy.txt",
    "epg": "https://epg.112114.xyz/?ch={name}&date={date}",
    "logo": "https://epg.112114.xyz/logo/{name}.png"
+  },
+  {
+   "name": "Kimentanm",
+   "type": 0,
+   "url": "https://down.nigx.cn/raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
+   "playerType": 2
   }
  ],
  "doh": [
@@ -4380,35 +4377,12 @@
    ]
   },
   {
-   "name": "wp",
-   "hosts": [
-    "vip.123pan.cn",
-    "rescdn.wuxivlog.cn"
-   ],
-   "regex": [
-    "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:20.840000,[\\s\\S]*?#EXT-X-DISCONTINUITY",
-    "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:10.120000,[\\s\\S]*?#EXT-X-DISCONTINUITY",
-    "#EXTINF.*?\\s+.*?1o.*?\\.ts\\s+"
-   ]
-  },
-  {
    "name": "农民",
    "hosts": [
     "toutiaovod.com"
    ],
    "regex": [
     "video/tos/cn"
-   ]
-  },
-  {
-   "name": "暴风",
-   "hosts": [
-    "bfzy",
-    "s5.bfzycdn"
-   ],
-   "regex": [
-    "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:3,[\\s\\S]*?#EXT-X-DISCONTINUITY",
-    "#EXTINF.*?\\s+.*?1o.*?\\.ts\\s+"
    ]
   },
   {
@@ -4427,6 +4401,52 @@
    ],
    "regex": [
     "is_play_url="
+   ]
+  },
+  {
+   "name": "磁力广告",
+   "hosts": [
+    "magnet"
+   ],
+   "regex": [
+    "更多",
+    "请访问",
+    "example",
+    "社 區",
+    "x u u",
+    "直 播",
+    "更 新",
+    "社 区",
+    "有趣",
+    "有 趣",
+    "英皇体育",
+    "全中文AV在线",
+    "澳门皇冠赌场",
+    "哥哥快来",
+    "美女荷官",
+    "裸聊",
+    "新片首发",
+    "UUE29"
+   ]
+  },
+  {
+   "name": "饭团点击",
+   "hosts": [
+    "dadagui",
+    "freeok",
+    "dadagui"
+   ],
+   "script": [
+    "document.querySelector(\"#playleftiframe\").contentWindow.document.querySelector(\"#start\").click();"
+   ]
+  },
+  {
+   "name": "毛驴点击",
+   "hosts": [
+    "www.maolvys.com"
+   ],
+   "script": [
+    "document.getElementsByClassName('swal-buttonswal-button--confirm')[0].click()"
    ]
   },
   {
